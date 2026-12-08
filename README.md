@@ -2,7 +2,7 @@
 
 ### Supported Providers and Models
 
-- Antrhopic Claude
+- Anthropic Claude
 - OpenAI
 - Google Gemini
 - GitHub Copilot
